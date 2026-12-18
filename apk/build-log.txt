@@ -1,0 +1,61 @@
+ok   treadmill speed 8.5 km/h
+ok   treadmill distance 1234 m
+ok   treadmill incline 10%
+ok   treadmill elapsed 600 s
+ok   more-data packet has no speed
+ok   negative incline -1.5%
+ok   energy 42 kcal and treadmill HR 140
+ok   speed 0 when stopped
+ok   short packet handled
+ok   strap HR 146
+ok   strap HR uint16
+ok   no skin contact -> no HR
+ok   set speed 10.25 km/h = 1025
+ok   set incline -2.5%
+ok   control response parsed
+ok   speed range 0.8-20 step 0.1
+ok   incline range 0-15 step 0.5
+ok   2700 samples read, damaged line skipped
+ok   moving time 45:00 (was 45:00)
+ok   elapsed time 47:00 incl. pause (was 47:00)
+ok   distance 7.50 km (was 7500.0)
+ok   climb 750 m from 10% incline (was 749.7199999999875)
+ok   heart rate avg 151 max 160
+ok   plan read back
+ok   pace at 10 km/h is 6:00 /km
+ok   FIT file written: build-test/sample.fit (43535 bytes)
+All core tests passed.
+ok   file type is activity
+ok   sport running (got running)
+ok   sub-sport treadmill (got treadmill)
+ok   distance 7.5 km (got 7500.0)
+ok   moving time 45:00 (got 2700.0)
+ok   elapsed 47:00 (got 2820.0)
+ok   heart rate in session
+ok   ascent 750 m (got 750)
+ok   avg speed 10 km/h (got 2.778 m/s)
+ok   2700 records (got 2700)
+ok   record heart rate (got 123)
+ok   record grade 10% (got 10.0)
+ok   record speed (got 2.778)
+ok   missing HR left empty
+ok   elevation climbs ~750 m (got 749.8)
+ok   pause recorded as timer stop/start: [('timer', 'start'), ('timer', 'stop_all'), ('timer', 'start'), ('timer', 'stop_all')]
+ok   activity summary present
+ALL FIT CHECKS PASSED
+build-tools: /usr/local/lib/android/sdk/build-tools/37.0.0
+platform: /usr/local/lib/android/sdk/platforms/android-38.0-beta1/android.jar
+version: 1
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+-rw-r--r-- 1 runner runner 62090 Dec 18 18:16 ../apk/Treadmill.apk
