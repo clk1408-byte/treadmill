@@ -44,8 +44,8 @@ ok   pause recorded as timer stop/start: [('timer', 'start'), ('timer', 'stop_al
 ok   activity summary present
 ALL FIT CHECKS PASSED
 build-tools: /usr/local/lib/android/sdk/build-tools/37.0.0
-platform: /usr/local/lib/android/sdk/platforms/android-38.0-beta1/android.jar
-version: 1
+platform: /usr/local/lib/android/sdk/platforms/android-36/android.jar
+version: 2
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 WARNING: A restricted method in java.lang.System has been called
@@ -58,4 +58,4 @@ WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLi
 WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
 WARNING: Restricted methods will be blocked in a future release unless native access is enabled
 
--rw-r--r-- 1 runner runner 62090 Dec 18 18:16 ../apk/Treadmill.apk
+-rw-r--r-- 1 runner runner 62090 Dec 18 18:22 ../apk/Treadmill.apk
