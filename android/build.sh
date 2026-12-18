@@ -6,7 +6,8 @@ cd "$(dirname "$0")"
 
 SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}"
 BT="$(ls -d "$SDK"/build-tools/* | sort -V | tail -1)"
-JAR="$(ls -d "$SDK"/platforms/android-* | sort -V | tail -1)/android.jar"
+# Newest stable platform (skip previews like android-38.0-beta1)
+JAR="$(ls -d "$SDK"/platforms/android-* | grep -E '/android-[0-9]+$' | sort -V | tail -1)/android.jar"
 VERSION_CODE="${GITHUB_RUN_NUMBER:-1}"
 echo "build-tools: $BT"; echo "platform: $JAR"; echo "version: $VERSION_CODE"
 
